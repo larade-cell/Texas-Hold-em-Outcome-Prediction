@@ -66,6 +66,20 @@ pip install numpy pandas matplotlib scikit-learn datasets jupyter
 
 Open the Jupyter notebook and run all cells. An internet connection is required to retrieve the dataset.
 
+## Visualizations
+
+### Winnings Rate by Table Size
+
+![Winnings Rate](images/winnings_rate.png)
+
+### Logistic Regression Confusion Matrix
+
+![Confusion Matrix](images/confusion_matrix.png)
+
+### Class Distribution
+
+![Class Distribution](images/class_distribution.png)
+
 ## Limitations and Future Work
 
 - Incorporate verified dealer-relative positional information.
